@@ -77,7 +77,7 @@ The same sample was used across the four methods so that the visualizations and 
 | Technique | Input dimensions | Output dimensions | Processing time |
 |---|---:|---:|---:|
 | PCA | 784 | 2 | 0.14 seconds |
-| t-SNE | 784 | 2 | 19.85 seconds |
+| t-SNE | 784 | 2 | 19.05 seconds |
 | LLE | 784 | 2 | 4.48 seconds |
 | MDS | 784 | 2 | 68.80 seconds |
 
