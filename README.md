@@ -8,7 +8,7 @@ The goal was not simply to run algorithms. It was to understand **why a business
 
 ### Project Workflow
 
-![Project workflow](images/project-workflow.png)
+![Project workflow](<images/Dimensionality Reduction Project Workflow.png>)
 
 ## 1. Why Did We Do This?
 
@@ -87,7 +87,7 @@ The same sample was used across the four methods so that the visualizations and 
 
 ### Processing-Time Comparison
 
-![Processing time comparison](images/algorithm-processing-time.png)
+![Processing time comparison](<images/Processing Time by Dimensionality Reduction Method.png>)
 
 ### Visual observations
 
