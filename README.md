@@ -6,6 +6,10 @@ This project explores how dimensionality reduction can make high-dimensional dat
 
 The goal was not simply to run algorithms. It was to understand **why a business might reduce data dimensions, how different methods behave, and what trade-offs a product or business team should consider when selecting an approach.**
 
+### Project Workflow
+
+![Project workflow](images/project-workflow.png)
+
 ## 1. Why Did We Do This?
 
 Real-world datasets can contain hundreds or thousands of features. For image data, each pixel can be a feature. A large number of features can make data harder to explore, visualize, store, and process.
@@ -80,6 +84,10 @@ The same sample was used across the four methods so that the visualizations and 
 | t-SNE | 784 | 2 | 19.05 seconds |
 | LLE | 784 | 2 | 4.48 seconds |
 | MDS | 784 | 2 | 68.80 seconds |
+
+### Processing-Time Comparison
+
+![Processing time comparison](images/algorithm-processing-time.png)
 
 ### Visual observations
 
