@@ -148,3 +148,10 @@ The broader takeaway is that dimensionality reduction is a tool for making compl
 ---
 
 *This is an educational portfolio project inspired by the study of dimensionality reduction and unsupervised learning. It is presented as a business-oriented exploration, not as a production-ready image-recognition solution.*
+
+
+## Learning Approach and AI Assistance
+
+ChatGPT was used as an AI learning assistant to help generate and explain parts of the Python code. The purpose of this project was not to claim that every line of code was written independently. The focus was to understand the business use case, why dimensionality reduction is useful, the purpose and trade-offs of the selected algorithms, and how to interpret the experimental results.
+
+I bring functional experience in enterprise applications, CRM, business processes, and product workflows. I used this project to connect that experience with AI/ML concepts by reviewing and running the generated code, examining the outputs, and interpreting the results from a business and Product Manager perspective. The code is a learning aid; understanding the use case and the decisions behind the technology is the main learning objective.
